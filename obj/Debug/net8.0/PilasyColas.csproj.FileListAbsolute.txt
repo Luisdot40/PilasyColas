@@ -1,0 +1,14 @@
+C:\Users\Wander\source\repos\PilasyColas\bin\Debug\net8.0\PilasyColas.exe
+C:\Users\Wander\source\repos\PilasyColas\bin\Debug\net8.0\PilasyColas.deps.json
+C:\Users\Wander\source\repos\PilasyColas\bin\Debug\net8.0\PilasyColas.runtimeconfig.json
+C:\Users\Wander\source\repos\PilasyColas\bin\Debug\net8.0\PilasyColas.dll
+C:\Users\Wander\source\repos\PilasyColas\bin\Debug\net8.0\PilasyColas.pdb
+C:\Users\Wander\source\repos\PilasyColas\obj\Debug\net8.0\PilasyColas.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Wander\source\repos\PilasyColas\obj\Debug\net8.0\PilasyColas.AssemblyInfoInputs.cache
+C:\Users\Wander\source\repos\PilasyColas\obj\Debug\net8.0\PilasyColas.AssemblyInfo.cs
+C:\Users\Wander\source\repos\PilasyColas\obj\Debug\net8.0\PilasyColas.csproj.CoreCompileInputs.cache
+C:\Users\Wander\source\repos\PilasyColas\obj\Debug\net8.0\PilasyColas.dll
+C:\Users\Wander\source\repos\PilasyColas\obj\Debug\net8.0\refint\PilasyColas.dll
+C:\Users\Wander\source\repos\PilasyColas\obj\Debug\net8.0\PilasyColas.pdb
+C:\Users\Wander\source\repos\PilasyColas\obj\Debug\net8.0\PilasyColas.genruntimeconfig.cache
+C:\Users\Wander\source\repos\PilasyColas\obj\Debug\net8.0\ref\PilasyColas.dll
